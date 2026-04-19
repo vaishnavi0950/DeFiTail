@@ -1,0 +1,16 @@
+data/
+*.allx
+*.adj
+*.x
+*.y
+*.tx
+*.ty
+*.pth
+*.pt
+ck/
+ckpt/
+checkpoint/
+checkpt_code/
+checkpt_sol/
+cksol/
+sample_data/
